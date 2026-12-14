@@ -1,17 +1,17 @@
-/* Данные, которые нужно заменить своими: врачи и прайс (ru / en) */
+/* Данные, которые нужно заменить своими: врачи и прайс */
 window.CLINIC = {
   doctors: [
-    { initials: 'ИФ', name: { ru: 'Имя Фамилия', en: 'Full Name' }, role: { ru: 'Офтальмолог', en: 'Ophthalmologist' }, exp: { ru: 'стаж: укажите', en: 'experience: add' } },
-    { initials: 'ИФ', name: { ru: 'Имя Фамилия', en: 'Full Name' }, role: { ru: 'ЛОР-врач', en: 'ENT specialist' }, exp: { ru: 'стаж: укажите', en: 'experience: add' } },
-    { initials: 'ИФ', name: { ru: 'Имя Фамилия', en: 'Full Name' }, role: { ru: 'Стоматолог', en: 'Dentist' }, exp: { ru: 'стаж: укажите', en: 'experience: add' } }
+    { initials: 'ИФ', name: 'Имя Фамилия', role: 'Офтальмолог', exp: 'стаж: укажите' },
+    { initials: 'ИФ', name: 'Имя Фамилия', role: 'ЛОР-врач', exp: 'стаж: укажите' },
+    { initials: 'ИФ', name: 'Имя Фамилия', role: 'Стоматолог', exp: 'стаж: укажите' }
   ],
   prices: [
-    { name: { ru: 'Комплексное обследование «Здоровый старт»', en: 'Full check-up “Healthy Start”' }, price: { ru: '000 000 сум', en: '000 000 UZS' }, sale: '−20%' },
-    { name: { ru: 'Консультация специалиста', en: 'Specialist consultation' }, price: { ru: '000 000 сум', en: '000 000 UZS' } },
-    { name: { ru: 'Профессиональная гигиена полости рта', en: 'Professional dental hygiene' }, price: { ru: '000 000 сум', en: '000 000 UZS' } },
-    { name: { ru: 'Семейная запись: двое и более', en: 'Family booking: two or more people' }, price: { ru: '000 000 сум', en: '000 000 UZS' }, sale: '−10%' },
-    { name: { ru: 'КТ-диагностика', en: 'CT imaging' }, price: { ru: '000 000 сум', en: '000 000 UZS' } }
+    { name: 'Комплексное обследование «Здоровый старт»', price: '000 000 сум', sale: '−20%' },
+    { name: 'Консультация специалиста', price: '000 000 сум' },
+    { name: 'Профессиональная гигиена полости рта', price: '000 000 сум' },
+    { name: 'Семейная запись: двое и более', price: '000 000 сум', sale: '−10%' },
+    { name: 'КТ-диагностика', price: '000 000 сум' }
   ],
-  // Дата отсчёта: год, месяц (0 = январь), день
+  // Дата, до которой идёт отсчёт: год, месяц (0 = январь), день
   newYear: [2027, 0, 1]
 };

@@ -33,5 +33,3 @@
 
 /* Горизонтальный телефон: не растягивать hero по высоте */
 @media(max-height:480px) and (orientation:landscape){section{padding:36px 0}.top{position:static}}
-
-@media(max-width:860px){nav a.lang{align-self:flex-start;margin-top:14px;padding:9px 16px;border-bottom:1px solid rgba(255,255,255,.45)}}

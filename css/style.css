@@ -95,7 +95,3 @@ footer.site a{text-decoration:none}
 footer.site a:hover{text-decoration:underline}
 
 @media(prefers-reduced-motion:reduce){.lights{animation:none}html{scroll-behavior:auto}.burger span{transition:none}}
-
-/* Переключатель языка */
-nav a.lang{border:1px solid rgba(255,255,255,.45);border-radius:8px;padding:5px 11px;font-size:14px;opacity:1}
-nav a.lang:hover{background:rgba(255,255,255,.12);text-decoration:none}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ProfiMed — клиника в Ташкенте: офтальмология, ЛОР, стоматология, КТ</title>
+<meta name="description" content="ProfiMed, Ташкент: офтальмология, ЛОР, стоматология и КТ. Новогодние предложения и запись на приём.">
+<meta name="theme-color" content="#101a33">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="en/">
+<link rel="alternate" hreflang="ru" href="./">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<div class="lights" aria-hidden="true"></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<a class="skip" href="#main">К содержимому</a>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><img src="assets/logo.svg" alt="" width="34" height="34"><span>ProfiMed</span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    <nav id="menu" aria-label="Основное меню">
+      <a href="#services">Направления</a><a href="#doctors">Врачи</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a>
+      <a class="btn small" href="#booking">Записаться</a>
+      <a class="lang" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <h1>Здоровое начало 2027 года</h1>
+      <p>Офтальмология, ЛОР, стоматология и КТ в одном здании в Ташкенте. Пройдите обследование до праздников, чтобы январь остался для отдыха.</p>
+      <div class="cta">
+        <a class="btn" href="#booking">Записаться на приём</a>
+        <a class="btn ghost" href="tel:+998951956119">Позвонить в клинику</a>
+      </div>
+      <div class="count" role="timer" aria-label="До Нового года осталось">
+        <div><b id="d">0</b><span>дней</span></div>
+        <div><b id="h">0</b><span>часов</span></div>
+        <div><b id="m">0</b><span>минут</span></div>
+        <div><b id="s">0</b><span>секунд</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>Направления</h2>
+      <p class="lead">Консультация, диагностика и лечение без поездок по разным центрам.</p>
+      <div class="grid">
+        <article class="card"><img src="assets/icons/eye.svg" alt="" width="44" height="44"><h3>Офтальмология</h3><p>Проверка зрения, лечение глаз, подбор очков и линз. Приём в порядке живой очереди.</p></article>
+        <article class="card"><img src="assets/icons/ear.svg" alt="" width="44" height="44"><h3>ЛОР</h3><p>Диагностика и лечение уха, горла и носа. Приём в порядке живой очереди.</p></article>
+        <article class="card"><img src="assets/icons/tooth.svg" alt="" width="44" height="44"><h3>Стоматология</h3><p>Осмотр, лечение, гигиена и протезирование. Запись на конкретное время.</p></article>
+        <article class="card"><img src="assets/icons/scan.svg" alt="" width="44" height="44"><h3>КТ-диагностика</h3><p>Трёхмерные снимки прямо в клинике. Только по предварительной записи.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="doctors" class="alt">
+    <div class="wrap">
+      <h2>Наши врачи</h2>
+      <p class="lead">Здесь будут карточки специалистов. Добавьте имена, стаж и фото, которые клиника разрешила публиковать.</p>
+      <div class="grid" id="docs"></div>
+    </div>
+  </section>
+
+  <section id="prices">
+    <div class="wrap">
+      <h2>Цены и новогодние предложения</h2>
+      <p class="lead">Акции действуют до 15 января. Окончательную стоимость лечения называет врач после осмотра.</p>
+      <div class="price" id="pricelist"></div>
+      <p class="note">Суммы условные. Замените их актуальным прайсом клиники в файле js/data.js.</p>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap narrow">
+      <h2>Частые вопросы</h2>
+      <details><summary>Нужна ли запись заранее?</summary><p>Стоматология и КТ работают по записи на точное время. В офтальмологию и ЛОР можно прийти без записи, приём идёт по живой очереди.</p></details>
+      <details><summary>Нужно ли направление от другого врача?</summary><p>На консультацию можно прийти без направления. Для КТ требования зависят от области снимка, уточните их на ресепшене.</p></details>
+      <details><summary>Что взять с собой?</summary><p>Документ и прошлые снимки или выписки, если они есть. Так осмотр пройдёт быстрее.</p></details>
+      <details><summary>Работает ли клиника в праздники?</summary><p>Укажите здесь график на 31 декабря и 1–3 января.</p></details>
+    </div>
+  </section>
+
+  <section id="booking">
+    <div class="wrap">
+      <div class="form">
+        <div>
+          <h2>Запишитесь до праздников</h2>
+          <p>Оставьте имя и телефон: администратор перезвонит, подтвердит время и поможет выбрать врача. Заявка сама по себе запись не подтверждает.</p>
+        </div>
+        <form id="f" novalidate>
+          <label>Имя<input name="name" required autocomplete="name"></label>
+          <label>Телефон<input name="phone" type="tel" required autocomplete="tel" placeholder="+998"></label>
+          <label>Направление
+            <select name="dir"><option>Нужна помощь с выбором</option><option>Офтальмология</option><option>ЛОР</option><option>Стоматология</option><option>КТ-диагностика</option></select>
+          </label>
+          <button class="btn" type="submit">Отправить заявку</button>
+          <div class="msg" id="msg" role="status" hidden></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site" id="contacts">
+  <div class="wrap">
+    <div><b>ProfiMed</b><br>Ташкент, ул. Мирабад, 6<br>Пн–Пт 09:00–19:00, Сб 09:00–18:00</div>
+    <div>
+      <a href="tel:+998951956119">+998 95 195 61 19</a><br>
+      <a href="tel:+998712156119">+998 71 215 61 19</a><br>
+      <a href="tel:+998990776119">+998 99 077 61 19</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/snow.js"></script>
+</body>
+</html>
